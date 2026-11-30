@@ -1,10 +1,10 @@
 name: Vérification du planning Cnam
 
 on:
-  # Chaque passage relance lui-même le suivant 10 min plus tard (dernière étape).
-  # La programmation GitHub ci-dessous ne sert que de roue de secours pour redémarrer
-  # la chaîne si elle s'arrête (GitHub saute souvent ces passages programmés).
-  # Pour tout arrêter : onglet Actions → « Vérification du planning Cnam » → Disable workflow.
+  # Verification automatique toutes les 10 minutes, jour et nuit (heure UTC).
+  # Chaque passage est INDEPENDANT : si l'un echoue, traine ou est annule,
+  # le suivant repart quand meme 10 min plus tard. Rien a relancer a la main.
+  # Pour tout arreter : onglet Actions -> "Verification du planning Cnam" -> Disable workflow.
   schedule:
     - cron: '3-59/10 * * * *'
   workflow_dispatch:
@@ -15,9 +15,8 @@ on:
         default: false
 
 permissions:
-  contents: write   # enregistrer data/ et planning.ics
-  issues: write     # créer les notifications (issues GitHub)
-  actions: write    # relancer la vérification suivante
+  contents: write
+  issues: write
 
 concurrency:
   group: planning
@@ -26,20 +25,17 @@ concurrency:
 jobs:
   verifier:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 15
     steps:
-      - name: Noter l'heure de départ
-        run: echo "DEBUT=$(date +%s)" >> "$GITHUB_ENV"
-
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
-          persist-credentials: false   # le jeton n'est pas laissé dans .git/config
+          persist-credentials: false
 
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 20
 
-      - name: Installer les dépendances (versions figées, sans scripts)
+      - name: Installer les dependances (versions figees, sans scripts)
         run: |
           npm ci --ignore-scripts --no-audit --no-fund
           npx playwright install --with-deps chromium
@@ -49,13 +45,13 @@ jobs:
           PLANNING_URL: ${{ secrets.PLANNING_URL }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
-          MAIL_TO: ${{ secrets.MAIL_TO }}   # toute la promo, en copie cachée
+          MAIL_TO: ${{ secrets.MAIL_TO }}
           WEEKS_AHEAD: '20'
           TEST_EMAIL: ${{ inputs.test_email }}
           PAGE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: node scraper/scrape.mjs
 
-      - name: Enregistrer les nouvelles données
+      - name: Enregistrer les nouvelles donnees
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -64,9 +60,9 @@ jobs:
           git add -A data
           if [ -f planning.ics ]; then git add planning.ics; fi
           if git diff --cached --quiet; then
-            echo "Rien à enregistrer."
+            echo "Rien a enregistrer."
           else
-            git commit -m "📅 Mise à jour du planning"
+            git commit -m "Mise a jour du planning"
             DEPOT="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
             git pull --rebase "$DEPOT" main
             git push "$DEPOT" HEAD:main
@@ -91,22 +87,3 @@ jobs:
           name: debug
           path: debug/
           if-no-files-found: ignore
-
-      # Relance la vérification suivante 10 min après le début de celle-ci (même en cas d'échec,
-      # mais pas si le passage a été annulé à la main : annuler un passage arrête la chaîne).
-      - name: Programmer la vérification suivante (dans 10 min)
-        if: ${{ !cancelled() }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-        run: |
-          reste=$(( DEBUT + 570 - $(date +%s) ))
-          if [ "$reste" -gt 0 ]; then echo "Attente de ${reste} s"; sleep "$reste"; fi
-          # GitHub répond parfois par une erreur passagère (HTTP 500) : on réessaie plusieurs fois
-          # au lieu de laisser la chaîne s'arrêter
-          for essai in 1 2 3 4 5 6; do
-            if gh workflow run planning.yml --ref main; then exit 0; fi
-            echo "Relance refusée (essai ${essai}/6), nouvel essai dans 30 s"
-            sleep 30
-          done
-          exit 1
