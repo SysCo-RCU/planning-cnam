@@ -1,9 +1,11 @@
 name: Vérification du planning Cnam
 
 on:
-  # Verification automatique toutes les 10 minutes, jour et nuit (heure UTC).
-  # Chaque passage est INDEPENDANT : si l'un echoue, traine ou est annule,
-  # le suivant repart quand meme 10 min plus tard. Rien a relancer a la main.
+  # La verification tourne toutes les 10 min grace au job "relancer" ci-dessous, qui est
+  # INDEPENDANT du scrape : meme si une verification echoue, traine ou est coupee, le prochain
+  # passage est quand meme programme -> la chaine ne peut pas mourir sur un seul incident.
+  # Le workflow_dispatch part toujours a l'heure (contrairement au cron, souvent saute par GitHub).
+  # La programmation cron ci-dessous ne sert que de secours pour redemarrer la chaine si besoin.
   # Pour tout arreter : onglet Actions -> "Verification du planning Cnam" -> Disable workflow.
   schedule:
     - cron: '3-59/10 * * * *'
@@ -17,15 +19,30 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 
 concurrency:
   group: planning
   cancel-in-progress: false
 
 jobs:
+  # Programme le prochain passage ~10 min apres le debut, independamment du scrape.
+  relancer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Programmer le prochain passage (dans 10 min)
+        if: ${{ always() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          sleep 570
+          gh workflow run planning.yml --ref main
+
   verifier:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
