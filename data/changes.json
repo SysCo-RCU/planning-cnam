@@ -1,5 +1,150 @@
 [
   {
+    "at": "2026-12-01T11:40:54.471Z",
+    "changes": [
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2026-12-01T13:30|USEG07|Turbomachines",
+          "date": "2026-12-01",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG07",
+          "title": "Turbomachines",
+          "type": "Cours",
+          "room": "Salle 106",
+          "teacher": "M NASRI Nacer",
+          "exam": false
+        },
+        "after": {
+          "id": "2026-12-01T13:30|USEG07|Turbomachines",
+          "date": "2026-12-01",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG07",
+          "title": "Turbomachines",
+          "type": "Cours",
+          "room": "Salle 303",
+          "teacher": "M NASRI Nacer",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 106",
+            "new": "Salle 303"
+          }
+        ]
+      },
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2026-12-02T09:00|USEG06|Energie électrique",
+          "date": "2026-12-02",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG06",
+          "title": "Energie électrique",
+          "type": "TPAE",
+          "room": "Pas de salle disponible - salle à Nancy impératif",
+          "teacher": "Mme SCOLARITÉ Surveillant.e",
+          "exam": false
+        },
+        "after": {
+          "id": "2026-12-02T09:00|USEG06|Energie électrique",
+          "date": "2026-12-02",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG06",
+          "title": "Energie électrique",
+          "type": "TPAE",
+          "room": "Distanciel",
+          "teacher": "Mme SCOLARITÉ Surveillant.e",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Pas de salle disponible - salle à Nancy impératif",
+            "new": "Distanciel"
+          }
+        ]
+      },
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2026-12-02T13:30|USEG06|Energie électrique",
+          "date": "2026-12-02",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG06",
+          "title": "Energie électrique",
+          "type": "Cours",
+          "room": "Pas de salle disponible - salle à Nancy impératif",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        },
+        "after": {
+          "id": "2026-12-02T13:30|USEG06|Energie électrique",
+          "date": "2026-12-02",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG06",
+          "title": "Energie électrique",
+          "type": "Cours",
+          "room": "Salle 302",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Pas de salle disponible - salle à Nancy impératif",
+            "new": "Salle 302"
+          }
+        ]
+      },
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-01-13T09:00|USEG07|Turbomachines",
+          "date": "2027-01-13",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG07",
+          "title": "Turbomachines",
+          "type": "Cours",
+          "room": "Salle 106",
+          "teacher": "M NASRI Nacer",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-01-13T09:00|USEG07|Turbomachines",
+          "date": "2027-01-13",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG07",
+          "title": "Turbomachines",
+          "type": "Cours",
+          "room": "Salle 304",
+          "teacher": "M NASRI Nacer",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 106",
+            "new": "Salle 304"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2026-11-27T10:18:01.078Z",
     "changes": [
       {
