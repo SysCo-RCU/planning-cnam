@@ -1,5 +1,480 @@
 [
   {
+    "at": "2026-12-03T15:04:57.848Z",
+    "changes": [
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-01-25T09:00|USR24K|",
+          "date": "2027-01-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-01-25T09:00|USR24K|",
+          "date": "2027-01-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 108",
+          "teacher": "Mme DARDINIER Valérie",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 302",
+            "new": "Salle 108"
+          },
+          {
+            "field": "teacher",
+            "label": "Enseignant",
+            "old": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+            "new": "Mme DARDINIER Valérie"
+          }
+        ]
+      },
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-01-25T09:00|USR24K|#2",
+          "date": "2027-01-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 108",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-01-25T09:00|USR24K|#2",
+          "date": "2027-01-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 106",
+          "teacher": "Mme DARDINIER Valérie",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 108",
+            "new": "Salle 106"
+          },
+          {
+            "field": "type",
+            "label": "Type",
+            "old": "Transitions",
+            "new": "TPAE"
+          },
+          {
+            "field": "teacher",
+            "label": "Enseignant",
+            "old": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+            "new": "Mme DARDINIER Valérie"
+          }
+        ]
+      },
+      {
+        "kind": "removed",
+        "before": {
+          "id": "2027-01-25T09:00|USR24K|#3",
+          "date": "2027-01-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 106",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        }
+      },
+      {
+        "kind": "moved",
+        "before": {
+          "id": "2027-01-27T13:30|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-27",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Cours Transition",
+          "room": "Salle 13",
+          "teacher": "M GARENC Philippe",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-01-25T09:00|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Cours Transition",
+          "room": "Salle 13",
+          "teacher": "M GARENC Philippe",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "date",
+            "label": "Date",
+            "old": "mer. 27 janv.",
+            "new": "lun. 25 janv."
+          },
+          {
+            "field": "start",
+            "label": "Heure de début",
+            "old": "13:30",
+            "new": "09:00"
+          },
+          {
+            "field": "end",
+            "label": "Heure de fin",
+            "old": "17:00",
+            "new": "12:30"
+          }
+        ]
+      },
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-01-25T13:30|USR24K|",
+          "date": "2027-01-25",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-01-25T13:30|USR24K|",
+          "date": "2027-01-25",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 108",
+          "teacher": "Mme DARDINIER Valérie",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 302",
+            "new": "Salle 108"
+          },
+          {
+            "field": "teacher",
+            "label": "Enseignant",
+            "old": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+            "new": "Mme DARDINIER Valérie"
+          }
+        ]
+      },
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-01-25T13:30|USR24K|#2",
+          "date": "2027-01-25",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 108",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-01-25T13:30|USR24K|#2",
+          "date": "2027-01-25",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 106",
+          "teacher": "Mme DARDINIER Valérie",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 108",
+            "new": "Salle 106"
+          },
+          {
+            "field": "type",
+            "label": "Type",
+            "old": "Transitions",
+            "new": "TPAE"
+          },
+          {
+            "field": "teacher",
+            "label": "Enseignant",
+            "old": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+            "new": "Mme DARDINIER Valérie"
+          }
+        ]
+      },
+      {
+        "kind": "removed",
+        "before": {
+          "id": "2027-01-25T13:30|USR24K|#3",
+          "date": "2027-01-25",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "",
+          "type": "TPAE",
+          "room": "Salle 106",
+          "teacher": "Mme EN COURS RECRUTEMENT ENSEIGNANT",
+          "exam": false
+        }
+      },
+      {
+        "kind": "moved",
+        "before": {
+          "id": "2027-01-27T09:00|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-27",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Cours Transition",
+          "room": "Salle 13",
+          "teacher": "M GARENC Philippe",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-01-25T13:30|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-25",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Cours Transition",
+          "room": "Salle 13",
+          "teacher": "M GARENC Philippe",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "date",
+            "label": "Date",
+            "old": "mer. 27 janv.",
+            "new": "lun. 25 janv."
+          },
+          {
+            "field": "start",
+            "label": "Heure de début",
+            "old": "09:00",
+            "new": "13:30"
+          },
+          {
+            "field": "end",
+            "label": "Heure de fin",
+            "old": "12:30",
+            "new": "17:00"
+          }
+        ]
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-27T09:00|USR24K|Entreprenariat Intrapreneuriat",
+          "date": "2027-01-27",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "Entreprenariat Intrapreneuriat",
+          "type": "Transitions",
+          "room": "Salle 201",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-01-27T13:30|USR24K|Entreprenariat Intrapreneuriat",
+          "date": "2027-01-27",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Entreprenariat Intrapreneuriat",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-01-27T13:30|USR24K|Entreprenariat Intrapreneuriat",
+          "date": "2027-01-27",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Entreprenariat Intrapreneuriat",
+          "type": "Transitions",
+          "room": "Salle 201",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 302",
+            "new": "Salle 201"
+          }
+        ]
+      },
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-01-27T13:30|USR24K|Entreprenariat Intrapreneuriat#2",
+          "date": "2027-01-27",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Entreprenariat Intrapreneuriat",
+          "type": "Transitions",
+          "room": "Salle 108",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-01-27T13:30|USR24K|Entreprenariat Intrapreneuriat#2",
+          "date": "2027-01-27",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Entreprenariat Intrapreneuriat",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 108",
+            "new": "Salle 302"
+          }
+        ]
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-27T13:30|USR24K|Entreprenariat Intrapreneuriat#3",
+          "date": "2027-01-27",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Entreprenariat Intrapreneuriat",
+          "type": "Transitions",
+          "room": "Salle 108",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        }
+      },
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-03-17T09:00|USR24P|#3",
+          "date": "2027-03-17",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-03-17T09:00|USR24P|#3",
+          "date": "2027-03-17",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 201",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 302",
+            "new": "Salle 201"
+          }
+        ]
+      },
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-03-17T13:30|USR24P|#3",
+          "date": "2027-03-17",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 302",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-03-17T13:30|USR24P|#3",
+          "date": "2027-03-17",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24P",
+          "title": "",
+          "type": "Transitions",
+          "room": "Salle 201",
+          "teacher": "M GRIFFITHS Stéphane",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 302",
+            "new": "Salle 201"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2026-12-01T11:40:54.471Z",
     "changes": [
       {
