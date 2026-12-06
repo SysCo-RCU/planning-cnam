@@ -1,9 +1,9 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-04T13:09:02.217Z",
+  "updatedAt": "2026-12-06T23:03:50.788Z",
   "lastChangeAt": "2026-12-03T15:04:57.848Z",
-  "windowStart": "2026-11-30",
-  "windowEnd": "2027-04-18",
+  "windowStart": "2026-12-07",
+  "windowEnd": "2027-04-25",
   "events": [
     {
       "id": "2026-11-16T09:00|USEG06|Résistance des matériaux",
@@ -571,8 +571,7 @@
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
       "session": 1,
-      "sessions": 33,
-      "notes": "Thématique : Réunion Promo"
+      "sessions": 33
     },
     {
       "id": "2026-12-07T09:00|USR24K|Innovation et Intelligence stragétique#2",
@@ -590,8 +589,7 @@
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
       "session": 1,
-      "sessions": 33,
-      "notes": "Thématique : Réunion Promo"
+      "sessions": 33
     },
     {
       "id": "2026-12-07T13:30|USR24K|Innovation et Intelligence stragétique",
@@ -609,8 +607,7 @@
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
       "session": 3,
-      "sessions": 33,
-      "notes": "Thématique : Réunion Promo"
+      "sessions": 33
     },
     {
       "id": "2026-12-07T13:30|USR24K|Innovation et Intelligence stragétique#2",
@@ -628,8 +625,7 @@
       "group": "2025/2028-ALT-Nancy-ING7400A Premier semestre",
       "ue": "Transitions S7",
       "session": 3,
-      "sessions": 33,
-      "notes": "Thématique : Réunion Promo"
+      "sessions": 33
     },
     {
       "id": "2026-12-08T09:00|USR24K|",
