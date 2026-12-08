@@ -1,5 +1,25 @@
 [
   {
+    "at": "2026-12-08T14:46:49.668Z",
+    "changes": [
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-10T09:00|USR24P|",
+          "date": "2026-12-10",
+          "start": "09:00",
+          "end": "10:00",
+          "code": "USR24P",
+          "title": "",
+          "type": "Cnamathon",
+          "room": "Sera affichée",
+          "teacher": "M FICK Gaël",
+          "exam": false
+        }
+      }
+    ]
+  },
+  {
     "at": "2026-12-03T15:04:57.848Z",
     "changes": [
       {
