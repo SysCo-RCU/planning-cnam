@@ -1,5 +1,80 @@
 [
   {
+    "at": "2026-12-09T09:12:28.447Z",
+    "changes": [
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-01-25T09:00|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Cours Transition",
+          "room": "Salle 13",
+          "teacher": "M GARENC Philippe",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-01-25T09:00|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-25",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Cours Transition",
+          "room": "Salle 303",
+          "teacher": "M GARENC Philippe",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 13",
+            "new": "Salle 303"
+          }
+        ]
+      },
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2027-01-25T13:30|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-25",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Cours Transition",
+          "room": "Salle 13",
+          "teacher": "M GARENC Philippe",
+          "exam": false
+        },
+        "after": {
+          "id": "2027-01-25T13:30|USR24K|Innovation et Intelligence stragétique",
+          "date": "2027-01-25",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USR24K",
+          "title": "Innovation et Intelligence stragétique",
+          "type": "Cours Transition",
+          "room": "Salle 303",
+          "teacher": "M GARENC Philippe",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 13",
+            "new": "Salle 303"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "at": "2026-12-08T14:46:49.668Z",
     "changes": [
       {
