@@ -1,5 +1,66 @@
 [
   {
+    "at": "2026-12-10T08:15:37.401Z",
+    "changes": [
+      {
+        "kind": "modified",
+        "before": {
+          "id": "2026-12-08T09:00|USR24K|",
+          "date": "2026-12-08",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "Cours Transition",
+          "room": "Salle 201",
+          "teacher": "M CLAIRE Johan",
+          "exam": false
+        },
+        "after": {
+          "id": "2026-12-08T09:00|USR24K|",
+          "date": "2026-12-08",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "Cours Transition",
+          "room": "Salle 106",
+          "teacher": "Mme HANNA Marie",
+          "exam": false
+        },
+        "fields": [
+          {
+            "field": "room",
+            "label": "Salle",
+            "old": "Salle 201",
+            "new": "Salle 106"
+          },
+          {
+            "field": "teacher",
+            "label": "Enseignant",
+            "old": "M CLAIRE Johan",
+            "new": "Mme HANNA Marie"
+          }
+        ]
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2026-12-08T09:00|USR24K|#2",
+          "date": "2026-12-08",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USR24K",
+          "title": "",
+          "type": "Cours Transition",
+          "room": "Salle 201",
+          "teacher": "M CLAIRE Johan",
+          "exam": false
+        }
+      }
+    ]
+  },
+  {
     "at": "2026-12-09T16:22:13.645Z",
     "changes": [
       {
