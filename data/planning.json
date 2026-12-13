@@ -1,9 +1,9 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-10T08:15:37.401Z",
+  "updatedAt": "2026-12-13T23:10:46.890Z",
   "lastChangeAt": "2026-12-10T08:15:37.401Z",
-  "windowStart": "2026-12-07",
-  "windowEnd": "2027-04-25",
+  "windowStart": "2026-12-14",
+  "windowEnd": "2027-05-02",
   "events": [
     {
       "id": "2026-11-16T09:00|USEG06|Résistance des matériaux",
@@ -768,8 +768,7 @@
       "group": "2025/2028-ALT-Nancy-ING3600A Annuel",
       "ue": "Sciences et techniques de l'ingénieur S7",
       "session": 20,
-      "sessions": 28,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 28
     },
     {
       "id": "2027-01-11T13:30|USEG07|Production du froid",
@@ -787,8 +786,7 @@
       "group": "2025/2028-ALT-Nancy-ING3600A Annuel",
       "ue": "Sciences et techniques de l'ingénieur S7",
       "session": 21,
-      "sessions": 28,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 28
     },
     {
       "id": "2027-01-12T09:00|USEG07|Turbomachines",
@@ -806,8 +804,7 @@
       "group": "2025/2028-ALT-Nancy-ING3600A Annuel",
       "ue": "Sciences et techniques de l'ingénieur S7",
       "session": 22,
-      "sessions": 28,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 28
     },
     {
       "id": "2027-01-13T09:00|USEG07|Turbomachines",
@@ -825,8 +822,7 @@
       "group": "2025/2028-ALT-Nancy-ING3600A Annuel",
       "ue": "Sciences et techniques de l'ingénieur S7",
       "session": 23,
-      "sessions": 28,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 28
     },
     {
       "id": "2027-01-14T13:30|USEG0A|",
@@ -843,8 +839,7 @@
       "category": "Cours mutualisé",
       "group": "2025/2028-ALT-Nancy-ING3600A Annuel",
       "session": 21,
-      "sessions": 74,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 74
     },
     {
       "id": "2027-01-18T09:00|USEG07|Production du froid",
@@ -862,8 +857,7 @@
       "group": "2025/2028-ALT-Nancy-ING3600A Annuel",
       "ue": "Sciences et techniques de l'ingénieur S7",
       "session": 24,
-      "sessions": 28,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 28
     },
     {
       "id": "2027-01-18T13:30|USEG07|Production du froid",
@@ -881,8 +875,7 @@
       "group": "2025/2028-ALT-Nancy-ING3600A Annuel",
       "ue": "Sciences et techniques de l'ingénieur S7",
       "session": 25,
-      "sessions": 28,
-      "notes": "Thématique : Lancement Sérious game"
+      "sessions": 28
     },
     {
       "id": "2027-01-19T09:00|USR24K|Innovation et Intelligence stragétique",
