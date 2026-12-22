@@ -1,5 +1,160 @@
 [
   {
+    "at": "2026-12-22T15:43:44.011Z",
+    "changes": [
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-10T13:30|USEG09|EnR",
+          "date": "2027-03-10",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG09",
+          "title": "EnR",
+          "type": "Cours",
+          "room": "Salle 214",
+          "teacher": "M NASRI Nacer",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-12T09:00|USEG09|SME",
+          "date": "2027-03-12",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG09",
+          "title": "SME",
+          "type": "Cours",
+          "room": "Distanciel",
+          "teacher": "M MARVILLET Christophe",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-12T13:30|USEG09|SME",
+          "date": "2027-03-12",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG09",
+          "title": "SME",
+          "type": "Cours",
+          "room": "Distanciel",
+          "teacher": "M MARVILLET Christophe",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-15T13:30|USEG09|EnR",
+          "date": "2027-03-15",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG09",
+          "title": "EnR",
+          "type": "Cours",
+          "room": "Salle 214",
+          "teacher": "M NASRI Nacer",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-19T09:00|USEG09|SME",
+          "date": "2027-03-19",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG09",
+          "title": "SME",
+          "type": "Cours",
+          "room": "Distanciel",
+          "teacher": "M MARVILLET Christophe",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-19T13:30|USEG09|SME",
+          "date": "2027-03-19",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG09",
+          "title": "SME",
+          "type": "Cours",
+          "room": "Distanciel",
+          "teacher": "M MARVILLET Christophe",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-26T09:00|USEG09|SME",
+          "date": "2027-03-26",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG09",
+          "title": "SME",
+          "type": "Cours",
+          "room": "Distanciel",
+          "teacher": "M MARVILLET Christophe",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-26T13:30|USEG09|SME",
+          "date": "2027-03-26",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG09",
+          "title": "SME",
+          "type": "Cours",
+          "room": "Distanciel",
+          "teacher": "M MARVILLET Christophe",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-05-05T09:00|USEG09|SME",
+          "date": "2027-05-05",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG09",
+          "title": "SME",
+          "type": "Cours",
+          "room": "Distanciel",
+          "teacher": "M MARVILLET Christophe",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-05-05T13:30|USEG09|SME",
+          "date": "2027-05-05",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG09",
+          "title": "SME",
+          "type": "Cours",
+          "room": "Distanciel",
+          "teacher": "M MARVILLET Christophe",
+          "exam": false
+        }
+      }
+    ]
+  },
+  {
     "at": "2026-12-22T15:32:13.064Z",
     "changes": [
       {
