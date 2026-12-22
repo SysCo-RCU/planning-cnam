@@ -1,5 +1,85 @@
 [
   {
+    "at": "2026-12-22T15:03:57.301Z",
+    "changes": [
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-12T13:30|USEG06|Energie électrique",
+          "date": "2027-01-12",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG06",
+          "title": "Energie électrique",
+          "type": "Cours",
+          "room": "Salle 107",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-13T13:30|USEG06|Energie électrique",
+          "date": "2027-01-13",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG06",
+          "title": "Energie électrique",
+          "type": "Cours",
+          "room": "Salle 304",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-14T09:00|USEG06|Energie électrique",
+          "date": "2027-01-14",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG06",
+          "title": "Energie électrique",
+          "type": "Cours",
+          "room": "Salle 106",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-15T13:30|USEG06|Energie électrique",
+          "date": "2027-01-15",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG06",
+          "title": "Energie électrique",
+          "type": "Cours",
+          "room": "Salle 106",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-01-20T13:30|USEG06|Energie électrique",
+          "date": "2027-01-20",
+          "start": "13:30",
+          "end": "15:30",
+          "code": "USEG06",
+          "title": "Energie électrique",
+          "type": "Examen",
+          "room": "Salle 106",
+          "teacher": "M REBAA El-Hadi",
+          "exam": true
+        }
+      }
+    ]
+  },
+  {
     "at": "2026-12-10T08:15:37.401Z",
     "changes": [
       {

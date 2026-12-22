@@ -1,7 +1,7 @@
 {
   "source": "Cnam Grand Est",
-  "updatedAt": "2026-12-20T23:05:21.127Z",
-  "lastChangeAt": "2026-12-10T08:15:37.401Z",
+  "updatedAt": "2026-12-22T15:03:57.301Z",
+  "lastChangeAt": "2026-12-22T15:03:57.301Z",
   "windowStart": "2026-12-21",
   "windowEnd": "2027-05-09",
   "events": [
@@ -807,6 +807,24 @@
       "sessions": 28
     },
     {
+      "id": "2027-01-12T13:30|USEG06|Energie électrique",
+      "date": "2027-01-12",
+      "start": "13:30",
+      "end": "17:00",
+      "code": "USEG06",
+      "title": "Energie électrique",
+      "type": "Cours",
+      "exam": false,
+      "room": "Salle 107",
+      "teacher": "M REBAA El-Hadi",
+      "centre": "Centre de Nancy",
+      "category": "Cours",
+      "group": "2025/2028-ALT-Nancy-ING3600A Annuel",
+      "ue": "Sciences S7",
+      "session": 28,
+      "sessions": 32
+    },
+    {
       "id": "2027-01-13T09:00|USEG07|Turbomachines",
       "date": "2027-01-13",
       "start": "09:00",
@@ -825,6 +843,42 @@
       "sessions": 28
     },
     {
+      "id": "2027-01-13T13:30|USEG06|Energie électrique",
+      "date": "2027-01-13",
+      "start": "13:30",
+      "end": "17:00",
+      "code": "USEG06",
+      "title": "Energie électrique",
+      "type": "Cours",
+      "exam": false,
+      "room": "Salle 304",
+      "teacher": "M REBAA El-Hadi",
+      "centre": "Centre de Nancy",
+      "category": "Cours",
+      "group": "2025/2028-ALT-Nancy-ING3600A Annuel",
+      "ue": "Sciences S7",
+      "session": 29,
+      "sessions": 32
+    },
+    {
+      "id": "2027-01-14T09:00|USEG06|Energie électrique",
+      "date": "2027-01-14",
+      "start": "09:00",
+      "end": "12:30",
+      "code": "USEG06",
+      "title": "Energie électrique",
+      "type": "Cours",
+      "exam": false,
+      "room": "Salle 106",
+      "teacher": "M REBAA El-Hadi",
+      "centre": "Centre de Nancy",
+      "category": "Cours",
+      "group": "2025/2028-ALT-Nancy-ING3600A Annuel",
+      "ue": "Sciences S7",
+      "session": 30,
+      "sessions": 32
+    },
+    {
       "id": "2027-01-14T13:30|USEG0A|",
       "date": "2027-01-14",
       "start": "13:30",
@@ -840,6 +894,24 @@
       "group": "2025/2028-ALT-Nancy-ING3600A Annuel",
       "session": 21,
       "sessions": 74
+    },
+    {
+      "id": "2027-01-15T13:30|USEG06|Energie électrique",
+      "date": "2027-01-15",
+      "start": "13:30",
+      "end": "17:00",
+      "code": "USEG06",
+      "title": "Energie électrique",
+      "type": "Cours",
+      "exam": false,
+      "room": "Salle 106",
+      "teacher": "M REBAA El-Hadi",
+      "centre": "Centre de Nancy",
+      "category": "Cours",
+      "group": "2025/2028-ALT-Nancy-ING3600A Annuel",
+      "ue": "Sciences S7",
+      "session": 31,
+      "sessions": 32
     },
     {
       "id": "2027-01-18T09:00|USEG07|Production du froid",
@@ -933,6 +1005,25 @@
       "session": 26,
       "sessions": 28,
       "notes": "Thématique : INNOVATION Restitution de l’exploration & atelier Attributs®"
+    },
+    {
+      "id": "2027-01-20T13:30|USEG06|Energie électrique",
+      "date": "2027-01-20",
+      "start": "13:30",
+      "end": "15:30",
+      "code": "USEG06",
+      "title": "Energie électrique",
+      "type": "Examen",
+      "exam": true,
+      "room": "Salle 106",
+      "teacher": "M REBAA El-Hadi",
+      "centre": "Centre de Nancy",
+      "category": "Contrôle continu",
+      "group": "2025/2028-ALT-Nancy-ING3600A Annuel",
+      "ue": "Sciences S7",
+      "session": 32,
+      "sessions": 32,
+      "notes": "Composition en présentiel · Thématique : INNOVATION Restitution de l’exploration & atelier Attributs®"
     },
     {
       "id": "2027-01-21T13:30|USEG0A|",
