@@ -1,5 +1,130 @@
 [
   {
+    "at": "2026-12-22T15:32:13.064Z",
+    "changes": [
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-08T09:00|USEG08|",
+          "date": "2027-03-08",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG08",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 214",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-08T13:30|USEG08|",
+          "date": "2027-03-08",
+          "start": "13:30",
+          "end": "17:00",
+          "code": "USEG08",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 214",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-10T09:00|USEG08|",
+          "date": "2027-03-10",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG08",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 214",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-15T09:00|USEG08|",
+          "date": "2027-03-15",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG08",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 214",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-18T09:00|USEG08|",
+          "date": "2027-03-18",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG08",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 214",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-22T09:00|USEG08|",
+          "date": "2027-03-22",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG08",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 214",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-03-23T09:00|USEG08|",
+          "date": "2027-03-23",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG08",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 214",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        }
+      },
+      {
+        "kind": "added",
+        "after": {
+          "id": "2027-05-03T09:00|USEG08|",
+          "date": "2027-05-03",
+          "start": "09:00",
+          "end": "12:30",
+          "code": "USEG08",
+          "title": "",
+          "type": "Cours",
+          "room": "Salle 214",
+          "teacher": "M REBAA El-Hadi",
+          "exam": false
+        }
+      }
+    ]
+  },
+  {
     "at": "2026-12-22T15:03:57.301Z",
     "changes": [
       {
